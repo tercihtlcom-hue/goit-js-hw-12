@@ -1,44 +1,71 @@
 .header {
-  padding: 20px 0;
-}
-.nav {
+  background-color: #fff;
+  border-bottom: 1px solid #8b8b8b;
+  padding: 24px 0;
   display: flex;
-  justify-content: space-between;
+  justify-content: center; /* İçindeki her şeyi merkeze çiviler */
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
 }
-.nav-logo {
-  display: inline-flex;
+
+/* Arama Formu */
+.search-form {
+  display: flex;
+  gap: 8px; /* Input ve Buton arasındaki o meşhur boşluk */
+  align-items: center;
+}
+
+/* Input Alanı */
+.search-form input {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+
+  width: 272px;
+  height: 40px;
+  padding: 8px 16px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  outline: none;
+  transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.search-form input:hover {
+  border-color: #000;
+}
+
+.search-form input:focus {
+  border-color: #4e75ff;
+}
+
+/* Arama Butonu */
+.search-form button {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+
+  cursor: pointer;
+  display: flex;
   align-items: center;
   justify-content: center;
+  padding: 8px 20px;
+  min-width: 91px;
+  height: 40px;
+  background: #4e75ff;
+  border-radius: 8px;
+  border: none;
+  color: #ffffff;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
-.nav-list {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 40px;
-}
-.nav-link {
-  position: relative;
-  display: block;
-  font-weight: 500;
-  letter-spacing: 0.02em;
-  transition: 200ms ease-in;
-}
-.nav-link:hover,
-.nav-link:focus {
-  color: #747bff;
-}
-.nav-link::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%) translateY(100%);
-  width: 110%;
-  height: 4px;
-  border-radius: 4px;
-  transform-origin: center;
-  animation: stretch 400ms cubic-bezier(0.68, -0.55, 0.27, 1.55) 200ms both;
-}
-.nav-link.active::after {
-  background: #747bff;
+
+.search-form button:hover {
+  background-color: #6c8cff;
 }
